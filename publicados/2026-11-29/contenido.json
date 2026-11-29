@@ -1,0 +1,60 @@
+{
+ "serie": "chatgpt hacks",
+ "portada": {
+  "hashtag": "#CHATGPTHACKS",
+  "sticker": "esta semana ✦",
+  "foto": "luz-roja.jpg",
+  "titulo": "ChatGPT te regaló un <em style=\"font-style:italic;color:var(--pink)\">reinicio gratis</em> (y casi nadie lo ha encontrado).",
+  "subtitulo": "+ lo que tienes que guardar antes del 11 de diciembre"
+ },
+ "slides": [
+  {
+   "num": "01",
+   "etiqueta": "REINICIO GRATIS",
+   "titulo": "Tu <em>reinicio</em> escondido",
+   "grafico": "<div class=win style=\"left:0;top:0;width:580px;height:410px\"><div class=bar><i></i><i></i><i></i><span>ChatGPT · Ajustes · Uso</span></div><div style=\"padding:22px 26px\"><b style=\"font-family:Fr;font-size:30px\">Tu uso</b><div style=\"margin-top:16px\"><div style=\"display:flex;justify-content:space-between;font-size:22px\"><span>Límite de 5 horas</span><span style=\"font-family:JB;color:var(--mute)\">12%</span></div><div style=\"height:22px;border-radius:999px;background:rgba(255,255,255,.08);margin-top:8px;overflow:hidden\"><div style=\"width:12%;height:100%;background:var(--pink);border-radius:999px\"></div></div></div><div style=\"margin-top:16px\"><div style=\"display:flex;justify-content:space-between;font-size:22px\"><span>Límite semanal</span><span style=\"font-family:JB;color:var(--mute)\">35%</span></div><div style=\"height:22px;border-radius:999px;background:rgba(255,255,255,.08);margin-top:8px;overflow:hidden\"><div style=\"width:35%;height:100%;background:var(--vio);border-radius:999px\"></div></div></div><div style=\"display:flex;justify-content:space-between;align-items:center;margin-top:26px;background:rgba(255,255,255,.08);padding:14px 18px;border-radius:14px\"><span style=\"font-size:23px\">1 reinicio disponible</span><span style=\"background:var(--pink);color:#fff;font-weight:700;padding:8px 18px;border-radius:10px;font-size:21px\">Reset ✦</span></div></div></div><div class=note style=\"right:10px;top:40px;width:300px;transform:rotate(4deg)\">te devuelve<br>tu límite<br>de una ✓</div><div class=sticker style=\"right:40px;top:300px;font-size:30px;transform:rotate(-4deg)\">vence en ~1 mes</div>",
+   "texto": "Por un error suyo, OpenAI le dio a Go, Plus, Pro y Business <b>un reinicio de su límite</b> de uso.",
+   "caja_titulo": "DÓNDE ENCONTRARLO",
+   "caja_texto": "Ajustes → <span class=v>Uso (Usage)</span> → Reset. Úsalo cuando ya casi no te quede límite."
+  },
+  {
+   "num": "02",
+   "etiqueta": "LÍMITES",
+   "titulo": "Ahora se gasta <em>más rápido</em>",
+   "grafico": "<div class=win style=\"left:0;top:10px;width:600px;height:390px\"><div class=bar><i></i><i></i><i></i><span>Cuánto rinde tu límite</span></div><div style=\"padding:22px 26px\"><div style=\"font-family:JB;font-size:17px;color:var(--mute)\">LA MISMA TAREA AHORA GASTA…</div><div style=\"margin-top:16px\"><div style=\"display:flex;justify-content:space-between;font-size:22px\"><span>GPT-6.2 Astra</span><span style=\"font-family:JB;color:var(--pink);font-weight:500\">+40%</span></div><div style=\"height:22px;border-radius:999px;background:rgba(255,255,255,.08);margin-top:8px;overflow:hidden\"><div style=\"width:100%;height:100%;background:var(--pink);border-radius:999px\"></div></div></div><div style=\"margin-top:16px\"><div style=\"display:flex;justify-content:space-between;font-size:22px\"><span>GPT-6.2 Sol</span><span style=\"font-family:JB;color:var(--pink);font-weight:500\">+25%</span></div><div style=\"height:22px;border-radius:999px;background:rgba(255,255,255,.08);margin-top:8px;overflow:hidden\"><div style=\"width:78%;height:100%;background:var(--vio);border-radius:999px\"></div></div></div><div style=\"margin-top:16px\"><div style=\"display:flex;justify-content:space-between;font-size:22px\"><span>Otros modelos</span><span style=\"font-family:JB;color:var(--pink);font-weight:500\">igual</span></div><div style=\"height:22px;border-radius:999px;background:rgba(255,255,255,.08);margin-top:8px;overflow:hidden\"><div style=\"width:50%;height:100%;background:rgba(255,255,255,.35);border-radius:999px\"></div></div></div></div></div><div class=sticker style=\"right:30px;top:60px;font-size:34px;transform:rotate(5deg)\">desde el 26 nov</div><div class=note style=\"right:0;top:270px;width:300px;transform:rotate(3deg);font-size:24px\">lo de antes<br>no te lo cobran ✓</div>",
+   "texto": "Arreglaron el error: con GPT-6.2 Astra llegas al límite <b>40% más rápido</b> y con Sol, 25%.",
+   "caja_titulo": "EL DATO",
+   "caja_texto": "Los demás modelos no cambian. Para tareas simples usa uno <span class=v>más liviano</span> y rinde más."
+  },
+  {
+   "num": "03",
+   "etiqueta": "GPTs PERSONALIZADOS",
+   "titulo": "Tus GPTs <em>se apagan</em>",
+   "grafico": "<div class=win style=\"left:0;top:0;width:560px;height:410px\"><div class=bar><i></i><i></i><i></i><span>Mis GPTs</span></div><div style=\"padding:18px 26px\"><div style=\"display:flex;justify-content:space-between;align-items:center;margin-top:16px;font-size:23px\"><span>Profe de inglés</span><span style=\"background:var(--pink);color:#fff;font-weight:700;padding:6px 14px;border-radius:10px;font-size:19px\">Editar</span></div><div style=\"display:flex;justify-content:space-between;align-items:center;margin-top:16px;font-size:23px\"><span>Asistente de recetas</span><span style=\"background:var(--pink);color:#fff;font-weight:700;padding:6px 14px;border-radius:10px;font-size:19px\">Editar</span></div><div style=\"display:flex;justify-content:space-between;align-items:center;margin-top:16px;font-size:23px\"><span>Guionista TikTok</span><span style=\"background:var(--pink);color:#fff;font-weight:700;padding:6px 14px;border-radius:10px;font-size:19px\">Editar</span></div><div style=\"display:flex;justify-content:space-between;align-items:center;margin-top:16px;font-size:23px\"><span>Revisor de CV</span><span style=\"background:var(--pink);color:#fff;font-weight:700;padding:6px 14px;border-radius:10px;font-size:19px\">Editar</span></div><div style=\"margin-top:22px;font-family:JB;font-size:18px;color:var(--pink)\">⚠ Se retiran el 11 de diciembre</div></div></div><div class=win style=\"right:0;top:150px;width:340px;padding:20px 22px;transform:rotate(3deg);z-index:3\"><div style=\"font-family:JB;font-size:16px;color:var(--mute)\">DOCUMENTO · RESPALDO</div><div style=\"font-weight:700;font-size:24px;margin-top:8px;line-height:1.35\">✓ Instrucciones<br>✓ Archivos<br>✓ Iniciadores</div></div><div class=sticker style=\"right:40px;top:30px;font-size:34px;transform:rotate(-5deg)\">guárdalo hoy</div>",
+   "texto": "OpenAI programó el retiro de los GPTs personalizados para el <b>11 de diciembre</b>. Pasan a ser plugins.",
+   "caja_titulo": "CÓMO PROBARLO",
+   "caja_texto": "Mis GPTs → Editar → copia <span class=v>instrucciones y archivos</span> en un documento hoy."
+  },
+  {
+   "num": "04",
+   "etiqueta": "MIGRAR A PLUGIN",
+   "titulo": "Lo que <em>no</em> se pasa",
+   "grafico": "<div class=win style=\"left:0;top:0;width:600px;height:410px\"><div class=bar><i></i><i></i><i></i><span>GPT → plugin</span></div><div style=\"padding:16px 26px\"><div style=\"display:flex;justify-content:space-between;align-items:center;margin-top:14px;font-size:23px\"><span>Instrucciones → skill</span><span style=\"font-weight:700;font-size:24px;color:var(--pink)\">✓ pasa</span></div><div style=\"display:flex;justify-content:space-between;align-items:center;margin-top:14px;font-size:23px\"><span>Apps conectadas</span><span style=\"font-weight:700;font-size:24px;color:var(--pink)\">✓ pasa</span></div><div style=\"display:flex;justify-content:space-between;align-items:center;margin-top:14px;font-size:23px\"><span>Acciones personalizadas</span><span style=\"font-weight:700;font-size:24px;color:var(--mute)\">✕ no pasa</span></div><div style=\"display:flex;justify-content:space-between;align-items:center;margin-top:14px;font-size:23px\"><span>Iniciadores de chat</span><span style=\"font-weight:700;font-size:24px;color:var(--mute)\">✕ no pasa</span></div><div style=\"display:flex;justify-content:space-between;align-items:center;margin-top:14px;font-size:23px\"><span>Modelo elegido</span><span style=\"font-weight:700;font-size:24px;color:var(--mute)\">✕ no pasa</span></div></div></div><div class=win style=\"right:0;top:60px;width:320px;padding:20px 22px;transform:rotate(-3deg);z-index:3\"><div style=\"font-family:JB;font-size:16px;color:var(--mute)\">DESPUÉS, EN EL CHAT</div><div style=\"font-weight:700;font-size:26px;margin-top:10px\"><span style=\"color:var(--pink)\">@</span>Profe de inglés</div></div><div class=note style=\"right:20px;top:250px;width:290px;transform:rotate(4deg);font-size:24px\">empieza privado:<br>vuelve a compartirlo</div>",
+   "texto": "Tus instrucciones se vuelven una skill, pero <b>acciones, iniciadores y modelo</b> no se copian.",
+   "caja_titulo": "CÓMO PROBARLO",
+   "caja_texto": "Sigue el aviso de <span class=v>migración</span> en tu GPT publicado. Luego lo llamas con @ en el chat."
+  }
+ ],
+ "cierre": {
+  "mini": "guía",
+  "titulo": "¿Quieres la<br><em>guía paso a paso?</em>",
+  "palabra": "GPT",
+  "promesa": "y te mando la guía + plantilla por DM ✦",
+  "items": [
+   "Dónde está tu reinicio",
+   "Cómo rendir tu límite",
+   "Respaldar tus GPTs",
+   "Qué revisar al migrar"
+  ]
+ }
+}

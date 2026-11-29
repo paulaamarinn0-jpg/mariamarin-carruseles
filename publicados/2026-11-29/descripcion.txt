@@ -1,0 +1,14 @@
+ChatGPT te regaló un reinicio gratis 🎁 (y casi nadie lo ha encontrado) + lo que tienes que guardar antes del 11 de diciembre
+
+Lo que cambió en ChatGPT esta semana:
+
+1️⃣ Tu reinicio escondido: por un error en cómo contaban el uso de GPT-6.2, OpenAI le dio a los planes Go, Plus, Pro y Business un reinicio de límite. Está en Ajustes → Uso (Usage) → Reset y dura cerca de un mes. Úsalo cuando ya casi no te quede límite
+2️⃣ Ahora se gasta más rápido: desde el 26 de noviembre, con GPT-6.2 Astra llegas al límite 40% más rápido y con Sol, 25%. Lo que usaste antes no te lo cobran y los demás modelos no cambian
+3️⃣ Tus GPTs se apagan: OpenAI programó el retiro de los GPTs personalizados para el 11 de diciembre y los reemplaza por plugins. Copia hoy tus instrucciones y archivos
+4️⃣ Lo que no se pasa: al migrar, las instrucciones se vuelven una skill y las apps conectadas se mantienen, pero las acciones personalizadas, los iniciadores y el modelo elegido no se copian. El plugin empieza privado
+
+¿Ya encontraste tu reinicio? ✨
+
+💬 Comenta GPT y te mando por DM la guía paso a paso + una plantilla para respaldar tus GPTs.
+
+#inteligenciaartificial #ia #chatgpt #openai #trucosia #productividad #noticiasia #chatgpttips
