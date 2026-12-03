@@ -1,0 +1,60 @@
+{
+ "serie": "noticias IA",
+ "portada": {
+  "hashtag": "#NOTICIASIA",
+  "sticker": "esta semana ✦",
+  "titulo": "Claude ya vive en tu reloj <em style=\"font-style:italic;color:var(--pink)\">(y es gratis).</em>",
+  "subtitulo": "+ 3 lanzamientos de IA de esta semana que casi nadie vio",
+  "foto": "auto.png"
+ },
+ "slides": [
+  {
+   "num": "01",
+   "etiqueta": "APPLE WATCH",
+   "titulo": "Claude, <em>en tu muñeca</em>",
+   "grafico": "<div style=\"position:absolute;left:90px;top:0;width:330px;height:410px;border-radius:90px;background:#0d0716;border:10px solid #3a2a55;box-shadow:0 24px 50px rgba(0,0,0,.45)\"><div style=\"position:absolute;right:-24px;top:120px;width:16px;height:70px;border-radius:8px;background:#3a2a55\"></div><div style=\"padding:44px 30px;text-align:center\"><div style=\"font-family:JB;font-size:18px;color:var(--mute)\">Claude</div><div style=\"margin:34px auto 0;width:120px;height:120px;border-radius:50%;background:linear-gradient(135deg,var(--pink),var(--vio));display:flex;align-items:center;justify-content:center;font-size:56px;color:#fff;box-shadow:0 0 40px rgba(255,79,163,.5)\">✦</div><div style=\"display:flex;gap:7px;justify-content:center;align-items:center;margin-top:30px;height:50px\"><i style=\"width:9px;height:20px;border-radius:5px;background:var(--pink)\"></i><i style=\"width:9px;height:42px;border-radius:5px;background:var(--pink)\"></i><i style=\"width:9px;height:28px;border-radius:5px;background:var(--vio)\"></i><i style=\"width:9px;height:48px;border-radius:5px;background:var(--pink)\"></i><i style=\"width:9px;height:24px;border-radius:5px;background:var(--vio)\"></i><i style=\"width:9px;height:36px;border-radius:5px;background:var(--pink)\"></i></div><div style=\"font-size:24px;font-weight:700;margin-top:18px\">Escuchando…</div></div></div><div class=win style=\"left:500px;top:40px;width:430px;padding:22px 24px\"><div style=\"font-family:JB;font-size:16px;color:var(--mute)\">TÚ, HABLANDO</div><div style=\"font-size:25px;margin-top:8px;line-height:1.35\">¿Qué tengo mañana en el calendario?</div></div><div class=win style=\"left:540px;top:190px;width:390px;padding:22px 24px;transform:rotate(-2deg)\"><div style=\"font-family:JB;font-size:16px;color:var(--pink)\">✦ CLAUDE</div><div style=\"font-size:24px;margin-top:8px;line-height:1.35\">Grabación a las 10 y reunión con la marca a las 3.</div></div><div class=note style=\"left:600px;top:330px;transform:rotate(-4deg);font-size:26px;z-index:3\">plan gratis ✓</div>",
+   "texto": "Ya salió la app de Claude para Apple Watch: le hablas y te responde. <b>Funciona hasta en el plan gratis.</b>",
+   "caja_titulo": "CÓMO PROBARLO",
+   "caja_texto": "Actualiza Claude en tu iPhone, ábrelo en el reloj (watchOS 26) y pregúntale: <span class=v>¿qué tengo mañana?</span>"
+  },
+  {
+   "num": "02",
+   "etiqueta": "CHATGPT DOTS",
+   "titulo": "ChatGPT trabaja <em>sin que le escribas</em>",
+   "grafico": "<div class=win style=\"left:0;top:10px;width:640px;height:395px\"><div class=bar><i></i><i></i><i></i><span>Tu Dot · en progreso</span></div><div style=\"padding:24px 28px\"><div style=\"font-family:JB;font-size:17px;color:var(--mute)\">META</div><div style=\"font-family:Fr;font-weight:900;font-size:30px;margin-top:6px\">Ordenar mis colabs de diciembre</div><div style=\"margin-top:22px;display:flex;flex-direction:column;gap:14px;font-size:23px\"><div style=\"display:flex;gap:14px;align-items:center\"><span style=\"width:34px;height:34px;border-radius:50%;background:var(--pink);color:#fff;display:flex;align-items:center;justify-content:center;font-size:20px\">✓</span>Revisó tu correo y encontró 3 marcas</div><div style=\"display:flex;gap:14px;align-items:center\"><span style=\"width:34px;height:34px;border-radius:50%;background:var(--pink);color:#fff;display:flex;align-items:center;justify-content:center;font-size:20px\">✓</span>Armó la lista de fechas de entrega</div><div style=\"display:flex;gap:14px;align-items:center;color:var(--mute)\"><span style=\"width:34px;height:34px;border-radius:50%;border:3px solid var(--vio)\"></span>Te pide aprobación para responder</div></div></div></div><div class=sticker style=\"right:20px;top:40px;font-size:30px;transform:rotate(5deg)\">trabaja solo ✦</div><div class=win style=\"right:30px;top:200px;width:270px;padding:20px 22px;transform:rotate(3deg);z-index:3\"><div style=\"font-family:JB;font-size:16px;color:var(--mute)\">AHORA EN</div><div style=\"font-family:Fr;font-weight:900;font-size:40px;margin-top:4px\">Plus</div><div style=\"font-size:20px;color:var(--pink);font-weight:700;margin-top:4px\">antes solo en Pro</div></div>",
+   "texto": "Dots es el asistente que <b>sigue trabajando entre chats</b> con tus apps conectadas. Ya llega al plan Plus.",
+   "caja_titulo": "PÍDELE ASÍ",
+   "caja_texto": "Cada mañana revisa mi correo y dime qué <span class=v>colabs</span> necesitan respuesta hoy."
+  },
+  {
+   "num": "03",
+   "etiqueta": "ANDROID AUTO",
+   "titulo": "Gemini te lee <em>el correo</em> manejando",
+   "grafico": "<div class=win style=\"left:0;top:20px;width:700px;height:370px;background:#120a1f\"><div style=\"position:absolute;left:0;top:0;width:250px;height:100%;background:repeating-linear-gradient(135deg,#1d1230 0 30px,#21153a 30px 60px)\"><svg width=\"250\" height=\"370\" style=\"position:absolute;inset:0\"><path d=\"M40 340 C80 250 170 230 150 140 S210 40 230 20\" stroke=\"#9b6bff\" stroke-width=\"10\" fill=\"none\" stroke-linecap=\"round\"/></svg><div style=\"position:absolute;left:120px;top:210px;width:30px;height:30px;border-radius:50%;background:var(--pink);border:5px solid #fff\"></div></div><div style=\"position:absolute;left:280px;top:30px;right:30px\"><div style=\"display:flex;align-items:center;gap:12px\"><span style=\"width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,var(--pink),var(--vio));color:#fff;display:flex;align-items:center;justify-content:center;font-size:22px\">✦</span><b style=\"font-size:26px\">Gemini</b></div><div style=\"margin-top:18px;background:rgba(255,255,255,.08);padding:18px 20px;border-radius:18px;font-size:23px;line-height:1.4\">Tu cita del dentista se movió al viernes. ¿La cambio en tu calendario?</div><div style=\"display:flex;gap:12px;margin-top:18px\"><div style=\"background:var(--pink);color:#fff;font-weight:700;font-size:22px;padding:12px 24px;border-radius:14px\">Sí, cámbiala</div><div style=\"border:2px solid var(--line);font-size:22px;padding:12px 24px;border-radius:14px\">Luego</div></div></div></div><div class=note style=\"right:10px;top:60px;width:230px;transform:rotate(4deg);font-size:25px\">sin tocar<br>el celular ✓</div><div class=sticker style=\"right:30px;top:280px;font-size:26px;transform:rotate(-4deg)\">manos libres</div>",
+   "texto": "Revisa tu bandeja, <b>resume correos largos</b>, marca los importantes y mueve citas del calendario, todo por voz.",
+   "caja_titulo": "PÍDELE ASÍ",
+   "caja_texto": "Resúmeme el último correo de <span class=v>mi jefe</span> y márcalo como importante."
+  },
+  {
+   "num": "04",
+   "etiqueta": "GOOGLE FOTOS",
+   "titulo": "Videos <em>al ritmo</em> de la canción",
+   "grafico": "<div class=win style=\"left:46px;top:10px;width:860px;height:400px\"><div class=bar><i></i><i></i><i></i><span>Google Fotos · nuevo video</span></div><div style=\"padding:24px 28px\"><div style=\"display:flex;gap:14px\"><div style=\"flex:1;height:140px;border-radius:16px;background:linear-gradient(135deg,#ff8cc6,#9b6bff)\"></div><div style=\"flex:1;height:140px;border-radius:16px;background:linear-gradient(135deg,#ffd9a8,#ff4fa3)\"></div><div style=\"flex:1;height:140px;border-radius:16px;background:linear-gradient(135deg,#cdb8ff,#5b3bb0)\"></div><div style=\"flex:1;height:140px;border-radius:16px;background:linear-gradient(135deg,#ffb3d1,#ffd9a8)\"></div><div style=\"flex:1;height:140px;border-radius:16px;background:linear-gradient(135deg,#9b6bff,#ff4fa3)\"></div></div><div style=\"position:relative;margin-top:30px;height:60px;border-radius:12px;background:rgba(255,255,255,.06);display:flex;align-items:center;gap:4px;padding:0 14px;overflow:hidden\"><i style=\"width:6px;height:16px;background:var(--vio);border-radius:3px\"></i><i style=\"width:6px;height:34px;background:var(--pink);border-radius:3px\"></i><i style=\"width:6px;height:22px;background:var(--vio);border-radius:3px\"></i><i style=\"width:6px;height:44px;background:var(--pink);border-radius:3px\"></i><i style=\"width:6px;height:18px;background:var(--vio);border-radius:3px\"></i><i style=\"width:6px;height:30px;background:var(--pink);border-radius:3px\"></i><i style=\"width:6px;height:40px;background:var(--pink);border-radius:3px\"></i><i style=\"width:6px;height:20px;background:var(--vio);border-radius:3px\"></i><i style=\"width:6px;height:36px;background:var(--pink);border-radius:3px\"></i><i style=\"width:6px;height:14px;background:var(--vio);border-radius:3px\"></i><i style=\"width:6px;height:42px;background:var(--pink);border-radius:3px\"></i><i style=\"width:6px;height:26px;background:var(--vio);border-radius:3px\"></i><span style=\"margin-left:18px;font-family:JB;font-size:19px;color:var(--mute)\">♪ cortes sincronizados con el beat</span></div><div style=\"display:flex;justify-content:space-between;align-items:center;margin-top:24px\"><div style=\"display:flex;gap:10px\"><span style=\"font-family:JB;font-size:18px;background:var(--pinks);color:var(--pink);padding:8px 16px;border-radius:999px\">1 · momentos</span><span style=\"font-family:JB;font-size:18px;background:var(--lila);color:#d9c8ff;padding:8px 16px;border-radius:999px\">2 · plantilla</span><span style=\"font-family:JB;font-size:18px;background:var(--pinks);color:var(--pink);padding:8px 16px;border-radius:999px\">3 · canción</span></div><div style=\"background:#fff;color:var(--bg);font-weight:700;font-size:22px;padding:12px 24px;border-radius:14px\">Compartir</div></div></div></div><div class=sticker style=\"right:60px;top:-6px;font-size:28px;transform:rotate(4deg);z-index:3\">listo en segundos</div>",
+   "texto": "Google Fotos ya <b>corta tus clips al ritmo de la música</b> y está disponible en todo el mundo.",
+   "caja_titulo": "CÓMO PROBARLO",
+   "caja_texto": "En Google Fotos elige tus <span class=v>momentos favoritos</span>, una plantilla y una canción. Listo."
+  }
+ ],
+ "cierre": {
+  "mini": "pasos",
+  "titulo": "¿Quieres los<br><em>pasos de las 4?</em>",
+  "palabra": "RELOJ",
+  "promesa": "y te mando los pasos + links por DM ✦",
+  "items": [
+   "Claude en Apple Watch",
+   "ChatGPT Dots en Plus",
+   "Gemini en Android Auto",
+   "Videos en Google Fotos"
+  ]
+ }
+}
