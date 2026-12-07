@@ -1,0 +1,60 @@
+{
+ "serie": "noticias IA",
+ "portada": {
+  "hashtag": "#NOTICIASIA",
+  "sticker": "salió esta semana ✦",
+  "titulo": "Tus audífonos ya traducen <em style=\"font-style:italic;color:var(--pink)\">70 idiomas en vivo.</em>",
+  "subtitulo": "+ 3 cambios de IA de esta semana (uno te puede borrar tus chats)",
+  "foto": "luz-roja.jpg"
+ },
+ "slides": [
+  {
+   "num": "01",
+   "etiqueta": "LIVE TRANSLATE",
+   "titulo": "Traductor <em>en tus audífonos</em>",
+   "grafico": "<div class=win style=\"left:0;top:10px;width:580px;height:395px\"><div class=bar><i></i><i></i><i></i><span>Google Traductor · En vivo</span></div><div style=\"padding:22px 26px\"><div style=\"display:flex;gap:12px;align-items:center;font-size:22px\"><span style=\"background:var(--pink);color:#fff;padding:8px 16px;border-radius:999px;font-weight:700\">Español</span><span style=\"color:var(--mute)\">⇄</span><span style=\"background:rgba(255,255,255,.1);padding:8px 16px;border-radius:999px;font-weight:700\">Japonés</span></div><div style=\"margin-top:22px;font-family:JB;font-size:16px;color:var(--mute)\">ESCUCHAS EN TUS AUDÍFONOS</div><div style=\"margin-top:8px;font-size:26px;line-height:1.35;font-weight:700\">\"El tren a Kioto sale del andén 4 en diez minutos.\"</div><div style=\"display:flex;gap:6px;align-items:flex-end;height:50px;margin-top:20px\"><div style=\"width:12px;height:14px;border-radius:6px;background:var(--pink)\"></div><div style=\"width:12px;height:30px;border-radius:6px;background:var(--pink)\"></div><div style=\"width:12px;height:44px;border-radius:6px;background:var(--pink)\"></div><div style=\"width:12px;height:22px;border-radius:6px;background:var(--pink)\"></div><div style=\"width:12px;height:38px;border-radius:6px;background:var(--pink)\"></div><div style=\"width:12px;height:50px;border-radius:6px;background:var(--pink)\"></div><div style=\"width:12px;height:26px;border-radius:6px;background:var(--pink)\"></div><div style=\"width:12px;height:40px;border-radius:6px;background:var(--pink)\"></div><div style=\"width:12px;height:18px;border-radius:6px;background:var(--pink)\"></div><div style=\"width:12px;height:34px;border-radius:6px;background:var(--pink)\"></div><div style=\"width:12px;height:46px;border-radius:6px;background:var(--pink)\"></div><div style=\"width:12px;height:20px;border-radius:6px;background:var(--pink)\"></div><div style=\"width:12px;height:30px;border-radius:6px;background:var(--pink)\"></div><div style=\"width:12px;height:12px;border-radius:6px;background:var(--pink)\"></div><div style=\"width:12px;height:36px;border-radius:6px;background:var(--pink)\"></div><div style=\"width:12px;height:24px;border-radius:6px;background:var(--pink)\"></div></div></div></div><div class=win style=\"right:10px;top:70px;width:330px;padding:22px;transform:rotate(3deg);z-index:3\"><div style=\"font-family:JB;font-size:16px;color:var(--mute)\">FUNCIONA CON</div><div style=\"font-weight:700;font-size:26px;margin-top:8px;line-height:1.25\">cualquier audífono ✓</div><div style=\"font-size:20px;color:var(--mute);margin-top:8px\">Android y iPhone</div></div><div class=sticker style=\"right:40px;top:300px;font-size:28px;transform:rotate(-4deg)\">+70 idiomas</div>",
+   "texto": "Google Traductor ya usa Gemini 4: escuchas la traducción <b>con cualquier audífono</b>, en más de 70 idiomas.",
+   "caja_titulo": "CÓMO PROBARLO",
+   "caja_texto": "Actualiza Google Traductor → toca <span class=v>En vivo</span> → elige idiomas y conecta tus audífonos."
+  },
+  {
+   "num": "02",
+   "etiqueta": "GEMINI 4 LIVE",
+   "titulo": "Gemini responde <em>al instante</em>",
+   "grafico": "<div class=win style=\"left:0;top:10px;width:600px;height:395px\"><div class=bar><i></i><i></i><i></i><span>Gemini Live</span></div><div style=\"padding:22px 26px\"><div style=\"margin-left:auto;width:max-content;max-width:85%;background:var(--lila);padding:12px 18px;border-radius:18px 18px 4px 18px;font-size:22px\">¿Qué me pongo para una entrevista a las 9?</div><div style=\"display:flex;gap:12px;margin-top:16px\"><div style=\"width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,var(--pink),var(--vio));flex:none;color:#fff;display:flex;align-items:center;justify-content:center;font-size:22px\">✦</div><div style=\"background:rgba(255,255,255,.08);padding:12px 18px;border-radius:4px 18px 18px 18px;font-size:22px;line-height:1.35\">Algo sencillo: camisa clara, pantalón oscuro y zapatos cómodos…</div></div><div style=\"display:flex;gap:10px;margin-top:22px\"><span style=\"font-family:JB;font-size:18px;background:var(--pinks);color:var(--pink);padding:7px 14px;border-radius:999px\">✦ respondió en 0,39 s</span></div></div></div><div class=win style=\"right:0;top:60px;width:320px;padding:22px;transform:rotate(-3deg);z-index:3\"><div style=\"font-family:JB;font-size:16px;color:var(--mute)\">ANTES → AHORA</div><div style=\"display:flex;align-items:flex-end;gap:22px;margin-top:18px;height:130px\"><div style=\"flex:1;text-align:center\"><div style=\"height:96px;border-radius:12px;background:rgba(255,255,255,.12)\"></div><div style=\"font-size:18px;margin-top:6px;color:var(--mute)\">+1 s</div></div><div style=\"flex:1;text-align:center\"><div style=\"height:36px;border-radius:12px;background:var(--pink)\"></div><div style=\"font-size:18px;margin-top:6px;font-weight:700\">0,39 s</div></div></div></div><div class=note style=\"right:40px;top:310px;transform:rotate(4deg);font-size:24px;z-index:4\">sin pausas raras ✓</div>",
+   "texto": "Con Gemini 4 Live la voz responde en <b>0,39 segundos</b>. Antes tardaba más de uno. Ya se siente como llamada.",
+   "caja_titulo": "PÍDELE ASÍ",
+   "caja_texto": "Abre Gemini, toca Live y dile: ayúdame a practicar mi <span class=v>entrevista de trabajo</span>."
+  },
+  {
+   "num": "03",
+   "etiqueta": "SEARCH LIVE",
+   "titulo": "Google te <em>muestra</em> la respuesta",
+   "grafico": "<div class=win style=\"left:0;top:10px;width:560px;height:395px\"><div class=bar><i></i><i></i><i></i><span>Google · Live</span></div><div style=\"padding:22px 26px\"><div style=\"font-family:JB;font-size:16px;color:var(--mute)\">TÚ HABLAS</div><div style=\"font-size:24px;margin-top:6px;font-weight:700\">\"Compárame estas dos licuadoras\"</div><div style=\"display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px\"><div style=\"background:rgba(255,255,255,.08);border-radius:14px;padding:14px;font-size:20px\"><b>Modelo A</b><br>✓ 1.200 W<br>✓ vaso de vidrio</div><div style=\"background:rgba(255,255,255,.08);border-radius:14px;padding:14px;font-size:20px\"><b>Modelo B</b><br>✓ más barata<br>→ 800 W</div></div><div style=\"margin-top:16px;font-family:JB;font-size:18px;color:var(--pink)\">♪ te lo explica en voz + en pantalla</div></div></div><div class=win style=\"right:10px;top:80px;width:320px;padding:22px;transform:rotate(3deg);z-index:3\"><div style=\"font-family:JB;font-size:16px;color:var(--mute)\">RESPUESTAS EN PANTALLA</div><div style=\"font-size:22px;margin-top:10px;line-height:1.4\">· lugares cerca<br>· comparaciones<br>· pasos a seguir</div></div><div class=sticker style=\"right:30px;top:20px;font-size:26px;transform:rotate(-5deg)\">llegando ✦</div>",
+   "texto": "Le preguntas en voz alta a Google y además de hablarte <b>te pone la respuesta en pantalla</b>.",
+   "caja_titulo": "CÓMO PROBARLO",
+   "caja_texto": "App de Google → ícono <span class=v>Live</span> bajo el buscador. Llega a todo el mundo en semanas."
+  },
+  {
+   "num": "04",
+   "etiqueta": "COPILOT",
+   "titulo": "Copilot: <em>salva tus chats</em>",
+   "grafico": "<div class=win style=\"left:0;top:10px;width:580px;height:395px\"><div class=bar><i></i><i></i><i></i><span>Copilot</span></div><div style=\"padding:24px 28px\"><div style=\"background:var(--pinks);color:var(--pink);font-weight:700;font-size:24px;padding:14px 18px;border-radius:14px\">⚠ Acción requerida</div><div style=\"font-size:23px;margin-top:18px;line-height:1.4\">Inicia sesión en la app actualizada para conservar tus chats.</div><div style=\"font-size:20px;margin-top:12px;color:var(--mute);line-height:1.35\">Lo que no se pase antes de esa fecha ya no se podrá migrar.</div><div style=\"margin-top:20px;background:#fff;color:var(--bg);font-weight:700;font-size:22px;padding:13px;border-radius:14px;text-align:center\">Iniciar sesión</div></div></div><div class=win style=\"right:20px;top:60px;width:300px;padding:0;overflow:hidden;transform:rotate(-3deg);z-index:3;text-align:center\"><div style=\"background:var(--pink);color:#fff;font-weight:700;font-size:22px;padding:10px\">DICIEMBRE</div><div style=\"font-family:Fr;font-weight:900;font-size:110px;line-height:1.1;padding:6px 0\">31</div></div><div class=note style=\"right:50px;top:300px;transform:rotate(5deg);font-size:24px;z-index:4\">hazlo hoy ✓</div>",
+   "texto": "Si usas Copilot gratis con cuenta personal, entra a la app nueva <b>antes del 31 de diciembre</b>.",
+   "caja_titulo": "EL DATO",
+   "caja_texto": "Inicia sesión en <span class=v>copilot.com</span> o baja la app nueva. Lo no migrado ya no se podrá pasar."
+  }
+ ],
+ "cierre": {
+  "mini": "pasos",
+  "titulo": "¿Quieres los<br><em>pasos de las 4?</em>",
+  "palabra": "TRADUCIR",
+  "promesa": "y te mando los pasos + links por DM ✦",
+  "items": [
+   "Traductor en audífonos",
+   "Gemini 4 Live",
+   "Search Live",
+   "Salvar chats de Copilot"
+  ]
+ }
+}
