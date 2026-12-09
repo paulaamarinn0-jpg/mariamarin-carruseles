@@ -1,0 +1,60 @@
+{
+ "serie": "noticias IA",
+ "portada": {
+  "hashtag": "#NANOBANANA3",
+  "sticker": "salió esta semana ✦",
+  "titulo": "Gemini ya edita tus fotos <em style=\"font-style:italic;color:var(--pink)\">objeto por objeto.</em>",
+  "subtitulo": "Nano Banana 3 es gratis: 4 trucos + el prompt exacto para probarlos hoy",
+  "foto": "lentes.jpg"
+ },
+ "slides": [
+  {
+   "num": "01",
+   "etiqueta": "TOCA Y EDITA",
+   "titulo": "Toca y cambia <em>solo eso</em>",
+   "grafico": "<div class=win style=\"left:0;top:10px;width:600px;height:395px\"><div class=bar><i></i><i></i><i></i><span>Gemini · editor de imagen</span></div><div style=\"padding:20px 24px;position:relative;height:330px\"><div style=\"position:absolute;left:24px;top:20px;width:552px;height:230px;border-radius:16px;background:linear-gradient(180deg,#3a2f5c,#2a2140)\"><div style=\"position:absolute;left:60px;bottom:0;width:432px;height:60px;background:#5b4a3a;border-radius:10px 10px 16px 16px\"></div><div style=\"position:absolute;left:150px;bottom:60px;width:90px;height:110px;border-radius:10px 10px 22px 22px;background:#f2f2f2\"></div><div style=\"position:absolute;left:300px;bottom:60px;width:110px;height:120px;border-radius:12px;background:var(--pink);outline:4px dashed #fff;outline-offset:8px\"></div><div style=\"position:absolute;left:350px;top:6px;font-family:JB;font-size:16px;background:#fff;color:var(--dk);padding:5px 10px;border-radius:8px\">✓ taza</div></div><div style=\"position:absolute;left:24px;right:24px;top:268px;background:rgba(255,255,255,.08);border-radius:14px;padding:12px 16px;font-size:21px;color:var(--mute)\">Ponla verde menta, lo demás igual…</div></div></div><div class=note style=\"right:10px;top:70px;width:300px;transform:rotate(4deg)\">Antes:<br>pedías un cambio y te cambiaba <b>toda</b> la foto</div><div class=sticker style=\"right:40px;top:300px;font-size:28px;transform:rotate(-4deg)\">1 toque ✓</div>",
+   "texto": "Abres la imagen, <b>tocas el objeto</b> y le pides el cambio. El resto de la foto queda igualito.",
+   "caja_titulo": "CÓMO PROBARLO",
+   "caja_texto": "En Gemini crea o sube una imagen → tócala → toca <span class=v>la taza</span> y escribe qué cambiar."
+  },
+  {
+   "num": "02",
+   "etiqueta": "SIN FONDO",
+   "titulo": "Fondo <em>transparente</em> en segundos",
+   "grafico": "<div class=win style=\"left:0;top:10px;width:560px;height:395px\"><div class=bar><i></i><i></i><i></i><span>logo-tienda.png</span></div><div style=\"margin:22px;height:300px;border-radius:14px;background-color:#fff;background-image:linear-gradient(45deg,#ddd 25%,transparent 25%),linear-gradient(-45deg,#ddd 25%,transparent 25%),linear-gradient(45deg,transparent 75%,#ddd 75%),linear-gradient(-45deg,transparent 75%,#ddd 75%);background-size:40px 40px;background-position:0 0,0 20px,20px -20px,-20px 0;display:flex;align-items:center;justify-content:center\"><div style=\"width:190px;height:190px;border-radius:50%;background:linear-gradient(135deg,var(--pink),var(--vio));display:flex;align-items:center;justify-content:center;color:#fff;font-family:Fr;font-weight:900;font-size:42px;text-align:center;line-height:1\">Dulce<br>Café</div></div></div><div class=win style=\"right:0;top:90px;width:340px;padding:22px;transform:rotate(3deg);z-index:3\"><div style=\"font-family:JB;font-size:16px;color:var(--mute)\">SIRVE PARA</div><div style=\"font-size:23px;margin-top:10px;line-height:1.45\">· tu logo<br>· stickers<br>· fotos de producto</div></div><div class=note style=\"right:40px;top:310px;transform:rotate(-4deg);font-size:24px;z-index:4\">adiós fondo ✓</div>",
+   "texto": "Le pides que quite el fondo y te deja la imagen <b>lista para poner encima</b> de cualquier diseño.",
+   "caja_titulo": "PÍDELE ASÍ",
+   "caja_texto": "Deja <span class=v>mi logo</span> sobre un fondo transparente y dámelo en PNG."
+  },
+  {
+   "num": "03",
+   "etiqueta": "COLOR EXACTO",
+   "titulo": "El color y la <em>letra exacta</em>",
+   "grafico": "<div class=win style=\"left:0;top:10px;width:580px;height:395px\"><div class=bar><i></i><i></i><i></i><span>flyer-promo</span></div><div style=\"padding:24px 28px\"><div style=\"height:150px;border-radius:16px;background:#1F3A5F;display:flex;align-items:center;justify-content:center;color:#fff;font-family:Fr;font-weight:900;font-size:50px\">2×1 HOY</div><div style=\"display:flex;gap:14px;margin-top:22px;align-items:center\"><div style=\"width:54px;height:54px;border-radius:12px;background:#1F3A5F;border:3px solid #fff\"></div><div style=\"font-family:JB;font-size:24px\">#1F3A5F</div><div style=\"margin-left:auto;font-family:JB;font-size:18px;background:var(--pinks);color:var(--pink);padding:7px 14px;border-radius:999px\">✦ color de tu marca</div></div><div style=\"margin-top:18px;font-size:22px;color:var(--mute)\">Fuente: <b style=\"color:var(--ink)\">Montserrat</b> ✓</div></div></div><div class=win style=\"right:0;top:70px;width:320px;padding:20px 22px;transform:rotate(-3deg);z-index:3\"><div style=\"font-family:JB;font-size:16px;color:var(--mute)\">ANTES</div><div style=\"font-size:23px;margin-top:8px;line-height:1.35\">\"azul oscuro\" → te daba cualquier azul</div></div><div class=sticker style=\"right:40px;top:300px;font-size:28px;transform:rotate(4deg)\">código hex ✓</div>",
+   "texto": "Ya entiende <b>códigos de color y nombres de fuentes</b>. Perfecto para que todo combine con tu marca.",
+   "caja_titulo": "PÍDELE ASÍ",
+   "caja_texto": "Pinta el fondo de color <span class=v>#1F3A5F</span> y pon el texto en fuente <span class=v>Montserrat</span>."
+  },
+  {
+   "num": "04",
+   "etiqueta": "TU ESTILO",
+   "titulo": "Tu estilo <em>con un @</em>",
+   "grafico": "<div class=win style=\"left:0;top:10px;width:600px;height:395px\"><div class=bar><i></i><i></i><i></i><span>Gemini · estilos</span></div><div style=\"padding:24px 26px\"><div style=\"display:flex;gap:12px\"><div style=\"width:100px;height:100px;border-radius:14px;background:linear-gradient(135deg,var(--pink),#ffb3d1)\"></div><div style=\"width:100px;height:100px;border-radius:14px;background:linear-gradient(135deg,var(--vio),var(--lila))\"></div><div style=\"width:100px;height:100px;border-radius:14px;background:#fff;color:var(--dk);font-family:Fr;font-weight:900;font-size:40px;display:flex;align-items:center;justify-content:center\">Aa</div></div><div style=\"font-family:JB;font-size:16px;color:var(--mute);margin-top:14px\">GUARDADO COMO</div><div style=\"font-size:28px;font-weight:700;margin-top:4px;color:var(--pink)\">@mimarca</div><div style=\"margin-top:20px;background:rgba(255,255,255,.08);border-radius:14px;padding:12px 16px;font-size:22px\">Haz un post de Navidad <b style=\"color:var(--pink)\">@mimarca</b></div></div></div><div class=note style=\"right:10px;top:80px;width:290px;transform:rotate(4deg)\">Sube una foto de referencia o guarda tus colores y fuentes</div><div class=sticker style=\"right:40px;top:310px;font-size:28px;transform:rotate(-4deg)\">siempre igual ✦</div>",
+   "texto": "Subes una referencia o guardas tus colores y fuentes, y luego <b>lo llamas con @</b> en cada imagen.",
+   "caja_titulo": "PÍDELE ASÍ",
+   "caja_texto": "Haz un post para anunciar <span class=v>mi promo de diciembre</span> con el estilo <span class=v>@mimarca</span>."
+  }
+ ],
+ "cierre": {
+  "mini": "prompts",
+  "titulo": "¿Quieres los<br><em>4 prompts?</em>",
+  "palabra": "BANANA",
+  "promesa": "y te mando los prompts + pasos por DM ✦",
+  "items": [
+   "Editar un solo objeto",
+   "Fondo transparente",
+   "Color y fuente exactos",
+   "Tu estilo con @"
+  ]
+ }
+}
