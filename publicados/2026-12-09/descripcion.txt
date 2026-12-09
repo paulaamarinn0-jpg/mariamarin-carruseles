@@ -2,7 +2,7 @@ Ya no tienes que rehacer toda la foto para cambiar una sola cosa 🤯 Google lan
 
 1. Toca y cambia solo eso: abres la imagen, tocas un objeto y le pides el cambio. El resto queda igualito.
 2. Fondo transparente: le pides que quite el fondo y te deja tu logo o producto listo para poner encima de cualquier diseño.
-3. Color y letra exacta: ya entiende códigos de color (como #1F3A5F) y nombres de fuentes, para que todo combine con tu marca.
+3. Color y letra exacta: ya entiende códigos de color y nombres de fuentes, para que todo combine con tu marca.
 4. Tu estilo con un @: subes una referencia o guardas tus colores y fuentes, y luego lo llamas con @ en cada imagen.
 
 Comenta BANANA y te mando los 4 prompts + los pasos por DM ✦
