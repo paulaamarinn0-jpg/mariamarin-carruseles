@@ -1,0 +1,69 @@
+{
+ "serie": "noticias IA",
+ "portada": {
+  "hashtag": "#CHATGPTVOZ",
+  "sticker": "cambió hoy ✦",
+  "titulo": "Desde hoy ChatGPT te habla <em style=\"font-style:italic;color:var(--pink)\">distinto.</em>",
+  "subtitulo": "Se apagó la voz de siempre: 5 cosas que cambian y cómo sacarle provecho hoy",
+  "foto": "auto.png"
+ },
+ "slides": [
+  {
+   "num": "01",
+   "etiqueta": "ADIÓS VOZ VIEJA",
+   "titulo": "Se apagó la <em>voz de siempre</em>",
+   "grafico": "<div class=win style=\"left:0;top:10px;width:580px;height:395px\"><div class=bar><i></i><i></i><i></i><span>ChatGPT · Ajustes → Voz</span></div><div style=\"padding:24px 28px\"><div style=\"display:flex;justify-content:space-between;align-items:center;padding:16px 0;border-bottom:2px solid var(--line);font-size:26px;color:var(--mute)\"><s>Standard</s><span style=\"font-family:JB;font-size:17px\">retirada</span></div><div style=\"display:flex;justify-content:space-between;align-items:center;padding:16px 0;border-bottom:2px solid var(--line);font-size:26px;color:var(--mute)\"><s>Advanced</s><span style=\"font-family:JB;font-size:17px\">retirada</span></div><div style=\"display:flex;justify-content:space-between;align-items:center;padding:16px 0;font-size:30px;font-weight:700\"><span style=\"color:var(--pink)\">Live ✓</span><span style=\"font-family:JB;font-size:17px;background:var(--pinks);color:var(--pink);padding:6px 12px;border-radius:999px\">GPT-Live</span></div></div></div><div class=note style=\"right:10px;top:70px;width:290px;transform:rotate(4deg)\">11 de diciembre:<br>todos pasan a <b>Live</b></div><div class=sticker style=\"right:40px;top:300px;font-size:28px;transform:rotate(-4deg)\">automático ✓</div>",
+   "texto": "OpenAI retiró las voces Standard y Advanced. Ahora todos usan <b>Live</b>, con un modelo nuevo: GPT-Live.",
+   "caja_titulo": "EL DATO",
+   "caja_texto": "Fecha del cambio: <span class=v>11 de diciembre de 2026</span>. No tienes que hacer nada: pasa solo."
+  },
+  {
+   "num": "02",
+   "etiqueta": "INTERRÚMPELA",
+   "titulo": "Ya la puedes <em>interrumpir</em>",
+   "grafico": "<div class=win style=\"left:0;top:10px;width:590px;height:395px\"><div class=bar><i></i><i></i><i></i><span>ChatGPT · Live</span></div><div style=\"padding:22px 26px;display:flex;flex-direction:column;gap:14px\"><div style=\"align-self:flex-start;max-width:420px;background:rgba(255,255,255,.08);border-radius:18px;padding:14px 18px;font-size:22px\">Para tu viaje a Cartagena te recomiendo primero…</div><div style=\"align-self:flex-end;max-width:380px;background:var(--pink);border-radius:18px;padding:14px 18px;font-size:22px;color:#fff\">Espera, ¿y si voy en enero?</div><div style=\"align-self:flex-start;max-width:420px;background:rgba(255,255,255,.08);border-radius:18px;padding:14px 18px;font-size:22px\">Mhmm, en enero cambia: hay temporada alta…</div></div></div><div class=note style=\"right:10px;top:80px;width:290px;transform:rotate(4deg)\">Escucha y habla <b>al mismo tiempo</b>, como una llamada</div><div class=sticker style=\"right:40px;top:310px;font-size:28px;transform:rotate(-4deg)\">sin esperar ✓</div>",
+   "texto": "Escucha mientras habla: la cortas, cambias de tema y <b>se adapta al instante</b>. Hasta dice \"mhmm\".",
+   "caja_titulo": "CÓMO PROBARLO",
+   "caja_texto": "Celular: toca el ícono de <span class=v>Voz</span> en la barra del chat. Web: botón <span class=v>Start Voice</span>."
+  },
+  {
+   "num": "03",
+   "etiqueta": "TU VOZ",
+   "titulo": "Escoge su voz <em>y su idioma</em>",
+   "grafico": "<div class=win style=\"left:0;top:10px;width:580px;height:395px\"><div class=bar><i></i><i></i><i></i><span>Ajustes → Voz → Voz</span></div><div style=\"padding:22px 26px;display:flex;flex-wrap:wrap;gap:12px\"><span style=\"font-size:22px;padding:10px 18px;border-radius:999px;border:2px solid var(--line)\">Arbor</span><span style=\"font-size:22px;padding:10px 18px;border-radius:999px;border:2px solid var(--line)\">Breeze</span><span style=\"font-size:22px;padding:10px 18px;border-radius:999px;border:2px solid var(--line)\">Cove</span><span style=\"font-size:22px;padding:10px 18px;border-radius:999px;background:var(--pink);color:#fff;font-weight:700\">Ember ✓</span><span style=\"font-size:22px;padding:10px 18px;border-radius:999px;border:2px solid var(--line)\">Juniper</span><span style=\"font-size:22px;padding:10px 18px;border-radius:999px;border:2px solid var(--line)\">Maple</span><span style=\"font-size:22px;padding:10px 18px;border-radius:999px;border:2px solid var(--line)\">Sol</span><span style=\"font-size:22px;padding:10px 18px;border-radius:999px;border:2px solid var(--line)\">Spruce</span><span style=\"font-size:22px;padding:10px 18px;border-radius:999px;border:2px solid var(--line)\">Vale</span><div style=\"width:100%;margin-top:14px;font-family:JB;font-size:17px;color:var(--mute)\">IDIOMA</div><div style=\"width:100%;font-size:26px;font-weight:700\">Español ✓</div></div></div><div class=note style=\"right:10px;top:80px;width:280px;transform:rotate(4deg)\">También le puedes pedir que hable <b>más lento</b></div><div class=sticker style=\"right:40px;top:310px;font-size:28px;transform:rotate(-4deg)\">9 voces ✦</div>",
+   "texto": "Tiene 9 voces para escoger y le fijas el idioma. La velocidad <b>se la pides hablando</b>.",
+   "caja_titulo": "DÓNDE ENCONTRARLO",
+   "caja_texto": "Ajustes → Voz → <span class=v>Voz</span> para cambiarla · Ajustes → Voz → <span class=v>Idioma</span>."
+  },
+  {
+   "num": "04",
+   "etiqueta": "TU LÍMITE",
+   "titulo": "¿Cuánto te <em>dura</em>?",
+   "grafico": "<div class=win style=\"left:0;top:10px;width:600px;height:395px\"><div class=bar><i></i><i></i><i></i><span>Live · cada 24 horas</span></div><div style=\"padding:14px 28px\"><div style=\"display:flex;justify-content:space-between;padding:14px 0;border-bottom:2px solid var(--line);font-size:25px\"><span>Gratis</span><b>limitado</b></div><div style=\"display:flex;justify-content:space-between;padding:14px 0;border-bottom:2px solid var(--line);font-size:25px\"><span>Go</span><b>3 horas</b></div><div style=\"display:flex;justify-content:space-between;padding:14px 0;border-bottom:2px solid var(--line);font-size:25px\"><span>Plus</span><b>3 horas</b></div><div style=\"display:flex;justify-content:space-between;padding:14px 0;font-size:25px\"><span>Pro</span><b style=\"color:var(--pink)\">15 h o ilimitado</b></div></div></div><div class=note style=\"right:10px;top:70px;width:280px;transform:rotate(4deg)\">Gratis usa la versión <b>Quip</b>, más pequeña</div><div class=sticker style=\"right:40px;top:310px;font-size:28px;transform:rotate(-4deg)\">se reinicia ✓</div>",
+   "texto": "El tiempo se cuenta <b>en 24 horas móviles</b>. Gratis tiene acceso limitado; Go y Plus, 3 horas.",
+   "caja_titulo": "EL DATO",
+   "caja_texto": "Pro de <span class=v>100 dólares</span>: 15 horas · Pro de <span class=v>200 dólares</span>: ilimitado."
+  },
+  {
+   "num": "05",
+   "etiqueta": "OJO CON ESTO",
+   "titulo": "Lo que Live <em>todavía no</em> hace",
+   "grafico": "<div class=win style=\"left:0;top:10px;width:580px;height:395px\"><div class=bar><i></i><i></i><i></i><span>Live · funciones</span></div><div style=\"padding:20px 28px;font-size:25px;line-height:2\"><div>✓ Conversar y que lo interrumpas</div><div>✓ Delegar las tareas difíciles</div><div style=\"color:var(--mute)\">→ Cámara: sigue con Advanced</div><div style=\"color:var(--mute)\">→ Compartir pantalla: igual</div></div></div><div class=note style=\"right:10px;top:70px;width:290px;transform:rotate(4deg)\">Tampoco está afinado para <b>varias personas</b> hablando</div><div class=sticker style=\"right:40px;top:310px;font-size:28px;transform:rotate(-4deg)\">por ahora ✦</div>",
+   "texto": "Live no ve tu cámara ni tu pantalla. Para eso, <b>la voz Advanced sigue activa</b> mientras tanto.",
+   "caja_titulo": "CÓMO PROBARLO",
+   "caja_texto": "En el celular, dentro de la voz, toca <span class=v>•••</span> para usar la cámara o compartir pantalla."
+  }
+ ],
+ "cierre": {
+  "mini": "guía",
+  "titulo": "¿Quieres la<br><em>guía completa?</em>",
+  "palabra": "VOZ",
+  "promesa": "y te mando los pasos para configurarla por DM ✦",
+  "items": [
+   "Activar Live",
+   "Cambiar voz e idioma",
+   "Límites por plan",
+   "Cámara y pantalla"
+  ]
+ }
+}
