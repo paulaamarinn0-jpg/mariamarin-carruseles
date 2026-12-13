@@ -1,0 +1,60 @@
+{
+ "serie": "noticias IA",
+ "portada": {
+  "hashtag": "#GEMINIPLUGINS",
+  "sticker": "salió esta semana ✦",
+  "titulo": "Gemini ya tiene plugins: escribes @ y te <em style=\"font-style:italic;color:var(--pink)\">arma el viaje.</em>",
+  "subtitulo": "+ 2 plugins más y un truco de Chrome que casi nadie ha probado",
+  "foto": "cocina.jpg"
+ },
+ "slides": [
+  {
+   "num": "01",
+   "etiqueta": "VIAJES",
+   "titulo": "Tu viaje completo <em>con un @</em>",
+   "grafico": "<div class=win style=\"left:0;top:10px;width:600px;height:395px\"><div class=bar><i></i><i></i><i></i><span>Gemini · Plugins</span></div><div style=\"padding:22px 26px;display:flex;flex-direction:column;gap:14px\"><div style=\"align-self:flex-end;max-width:440px;background:var(--pink);border-radius:18px 18px 4px 18px;padding:14px 18px;font-size:22px;color:#fff\"><b>@Viajes</b> 5 días en CDMX desde Bogotá</div><div style=\"align-self:flex-start;max-width:500px;background:rgba(255,255,255,.08);border-radius:4px 18px 18px 18px;padding:14px 18px;font-size:22px;line-height:1.4\">Listo ✦ Día 1: Coyoacán y Frida Kahlo. Día 2: Teotihuacán al amanecer…</div><div style=\"display:flex;gap:10px;flex-wrap:wrap\"><span style=\"font-family:JB;font-size:18px;background:var(--lila);color:#d9c8ff;padding:7px 14px;border-radius:999px\">✈ vuelos</span><span style=\"font-family:JB;font-size:18px;background:var(--lila);color:#d9c8ff;padding:7px 14px;border-radius:999px\">hoteles</span><span style=\"font-family:JB;font-size:18px;background:var(--pinks);color:var(--pink);padding:7px 14px;border-radius:999px\">✓ visa y pasaporte</span></div></div></div><div class=note style=\"right:10px;top:40px;width:300px;transform:rotate(4deg)\">Lleva maleta:<br>· chaqueta (noches frías)<br>· tenis cómodos<br>· pasaporte</div><div class=sticker style=\"right:30px;top:300px;font-size:26px;transform:rotate(-4deg)\">cuentas +18 ✓</div>",
+   "texto": "Busca vuelos y hoteles, arma el itinerario día a día y <b>revisa visa y pasaporte</b>.",
+   "caja_titulo": "PÍDELE ASÍ",
+   "caja_texto": "@ plugin de viajes: arma 5 días en <span class=v>CDMX</span> desde <span class=v>Bogotá</span> y dime qué papeles necesito."
+  },
+  {
+   "num": "02",
+   "etiqueta": "PRODUCTIVIDAD",
+   "titulo": "Tu resumen de <em>cada mañana</em>",
+   "grafico": "<div class=win style=\"left:0;top:10px;width:600px;height:395px\"><div class=bar><i></i><i></i><i></i><span>Gemini · Productividad</span></div><div style=\"padding:22px 26px;display:flex;flex-direction:column;gap:14px\"><b style=\"font-family:Fr;font-size:32px\">Buenos días, María ✦</b><div style=\"display:flex;justify-content:space-between;align-items:center;background:rgba(255,255,255,.06);border-radius:14px;padding:12px 16px;font-size:22px\"><span>Reunión con la marca</span><span style=\"font-family:JB;font-size:18px;background:var(--lila);color:#d9c8ff;padding:7px 14px;border-radius:999px\">10:00</span></div><div style=\"display:flex;justify-content:space-between;align-items:center;background:rgba(255,255,255,.06);border-radius:14px;padding:12px 16px;font-size:22px\"><span>Editar reel de Gemini</span><span style=\"font-family:JB;font-size:18px;background:var(--lila);color:#d9c8ff;padding:7px 14px;border-radius:999px\">tarea</span></div><div style=\"display:flex;justify-content:space-between;align-items:center;background:rgba(255,255,255,.06);border-radius:14px;padding:12px 16px;font-size:22px\"><span>3 correos sin responder</span><span style=\"font-family:JB;font-size:18px;background:var(--lila);color:#d9c8ff;padding:7px 14px;border-radius:999px\">!</span></div></div></div><div class=win style=\"right:0;top:120px;width:320px;padding:22px;transform:rotate(3deg);z-index:3\"><div style=\"font-family:JB;font-size:16px;color:var(--mute)\">CALENDARIO</div><div style=\"margin-top:12px;height:110px;border-radius:14px;background:linear-gradient(135deg,var(--pink),var(--vio));color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:700;font-size:26px\">Foco ✦<span style=\"font-size:18px;font-weight:500\">2:00 – 4:00 p.m.</span></div></div><div class=sticker style=\"right:40px;top:20px;font-size:26px;transform:rotate(-5deg)\">0 correos perdidos ✓</div>",
+   "texto": "Te junta reuniones, tareas y <b>los correos que se te pasaron</b>, y te aparta tiempo de foco.",
+   "caja_titulo": "PÍDELE ASÍ",
+   "caja_texto": "@ plugin de productividad: dame mi resumen de hoy y bloquéame <span class=v>2 horas</span> de foco."
+  },
+  {
+   "num": "03",
+   "etiqueta": "NEGOCIO",
+   "titulo": "Espía a tu <em>competencia</em>",
+   "grafico": "<div class=win style=\"left:0;top:10px;width:600px;height:395px\"><div class=bar><i></i><i></i><i></i><span>Gemini · Business</span></div><div style=\"padding:22px 26px;display:flex;flex-direction:column;gap:14px\"><div style=\"align-self:flex-end;max-width:440px;background:var(--pink);border-radius:18px 18px 4px 18px;padding:14px 18px;font-size:22px;color:#fff\"><b>@Business</b> compárame con los cafés de mi zona</div><div style=\"display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:10px;padding:12px 16px;border-radius:12px;font-size:22px;color:var(--mute);font-family:JB;font-size:17px\"><span>Café</span><span>Capuchino</span><span>Reseñas</span></div><div style=\"display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:10px;padding:12px 16px;border-radius:12px;font-size:22px;background:var(--pinks);font-weight:700\"><span>Tu café</span><span>$9.000</span><span>4,6 ★</span></div><div style=\"display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:10px;padding:12px 16px;border-radius:12px;font-size:22px;background:rgba(255,255,255,.06)\"><span>Café Aroma</span><span>$8.500</span><span>4,8 ★</span></div></div></div><div class=note style=\"right:0;top:70px;width:290px;transform:rotate(4deg)\">Idea: baja $500 y pide reseñas a tus clientes fieles</div><div class=sticker style=\"right:30px;top:310px;font-size:26px;transform:rotate(-4deg)\">+ te arma el post</div>",
+   "texto": "Compara <b>tus precios y reseñas</b> con los de la competencia y hasta te arma los posts.",
+   "caja_titulo": "PÍDELE ASÍ",
+   "caja_texto": "@ plugin Business: compara mis precios y reseñas con <span class=v>3 cafés</span> de mi zona."
+  },
+  {
+   "num": "04",
+   "etiqueta": "CHROME",
+   "titulo": "Chrome escribe <em>como tú</em>",
+   "grafico": "<div class=win style=\"left:0;top:10px;width:610px;height:395px\"><div class=bar><i></i><i></i><i></i><span>Chrome · Gmail</span></div><div style=\"display:flex;height:100%\"><div style=\"flex:1;padding:22px;font-size:21px;line-height:1.5;color:var(--mute)\">Para: marca@…<br><span style=\"color:#fff\">¡Hola, equipo! Qué chévere su propuesta, me encanta la idea de…</span><div style=\"margin-top:16px\"><span style=\"font-family:JB;font-size:18px;background:var(--pinks);color:var(--pink);padding:7px 14px;border-radius:999px\">✦ skill: escribe como yo</span></div></div><div style=\"width:230px;border-left:2px solid var(--line);padding:18px;font-size:18px\"><b style=\"font-size:20px\">Gemini</b><div style=\"margin-top:12px;color:var(--mute)\">Usé tu skill <b style=\"color:#fff\">\"Mi tono\"</b> automáticamente ✓</div><div style=\"margin-top:14px;font-family:JB;font-size:16px;color:var(--pink)\">/ o + para usarla a mano</div></div></div></div><div class=win style=\"right:0;top:140px;width:300px;padding:20px;transform:rotate(3deg);z-index:3\"><div style=\"font-family:JB;font-size:16px;color:var(--mute)\">ARCHIVOS DE REFERENCIA</div><div style=\"margin-top:10px;font-size:20px;line-height:1.7\">✦ correo-1.txt<br>✦ correo-2.txt<br>✦ correo-3.txt</div></div><div class=sticker style=\"right:30px;top:20px;font-size:26px;transform:rotate(-5deg)\">se aplica sola</div>",
+   "texto": "Creas una skill chateando, le subes tus ejemplos y <b>se aplica sola</b> cuando hace falta.",
+   "caja_titulo": "CÓMO PROBARLO",
+   "caja_texto": "Gemini en Chrome (compu): pide “ayúdame a crear una skill” y súbele <span class=v>3 correos tuyos</span>."
+  }
+ ],
+ "cierre": {
+  "mini": "prompts",
+  "titulo": "¿Quieres los<br><em>4 prompts?</em>",
+  "palabra": "PLUGINS",
+  "promesa": "y te mando los prompts + pasos por DM ✦",
+  "items": [
+   "Plugin de viajes",
+   "Resumen de la mañana",
+   "Plugin Business",
+   "Skills en Chrome"
+  ]
+ }
+}
