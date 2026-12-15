@@ -1,0 +1,60 @@
+{
+ "serie": "noticias IA",
+ "portada": {
+  "hashtag": "#CLAUDEWIDGETS",
+  "sticker": "salió esta semana ✦",
+  "titulo": "Claude ya te arma widgets para el celular <em style=\"font-style:italic;color:var(--pink)\">con un prompt.</em>",
+  "subtitulo": "+ 3 cosas que ChatGPT aprendió esta semana y casi nadie ha visto",
+  "foto": "luz-roja.jpg"
+ },
+ "slides": [
+  {
+   "num": "01",
+   "etiqueta": "CLAUDE",
+   "titulo": "Tu widget, <em>a tu medida</em>",
+   "grafico": "<div class=win style=\"left:0;top:10px;width:560px;height:395px\"><div class=bar><i></i><i></i><i></i><span>Claude · Widgets</span></div><div style=\"padding:22px 26px;display:flex;flex-direction:column;gap:14px\"><div style=\"align-self:flex-end;max-width:420px;background:var(--pink);border-radius:18px 18px 4px 18px;padding:14px 18px;font-size:22px;color:#fff\">Hazme un widget con cuenta regresiva para mi viaje a Cartagena</div><div style=\"align-self:flex-start;max-width:460px;background:rgba(255,255,255,.08);border-radius:4px 18px 18px 18px;padding:14px 18px;font-size:22px;line-height:1.4\">Listo ✦ Ya lo puedes agregar a tu pantalla de inicio.</div></div></div><div class=win style=\"right:20px;top:60px;width:330px;padding:22px;transform:rotate(3deg);z-index:3\"><div style=\"font-family:JB;font-size:16px;color:var(--mute)\">PANTALLA DE INICIO</div><div style=\"margin-top:12px;height:200px;border-radius:24px;background:linear-gradient(135deg,var(--pink),var(--vio));color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:700;font-size:64px\">12 días<span style=\"font-size:22px;font-weight:500\">para Cartagena ✈</span></div></div><div class=sticker style=\"right:40px;top:330px;font-size:26px;transform:rotate(-4deg)\">se actualiza solo ✓</div>",
+   "texto": "Le describes el widget y Claude lo arma. <b>Se actualiza solo</b> aunque tengas la app cerrada.",
+   "caja_titulo": "PÍDELE ASÍ",
+   "caja_texto": "Hazme un widget con cuenta regresiva para <span class=v>mi viaje a Cartagena</span>. (Planes Pro o superior)"
+  },
+  {
+   "num": "02",
+   "etiqueta": "CHATGPT",
+   "titulo": "ChatGPT ya <em>ve tus videos</em>",
+   "grafico": "<div class=win style=\"left:0;top:10px;width:600px;height:395px\"><div class=bar><i></i><i></i><i></i><span>ChatGPT · GPT-6.3 Astra</span></div><div style=\"padding:22px 26px;display:flex;flex-direction:column;gap:14px\"><div style=\"align-self:flex-end;display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.08);border-radius:14px;padding:12px 16px;font-size:20px\"><span style=\"width:64px;height:44px;border-radius:8px;background:linear-gradient(135deg,var(--vio),var(--pink));display:flex;align-items:center;justify-content:center;color:#fff\">▶</span>mi-reel.mp4</div><div style=\"align-self:flex-end;max-width:440px;background:var(--pink);border-radius:18px 18px 4px 18px;padding:14px 18px;font-size:22px;color:#fff\">¿En qué segundo pierdo la atención?</div><div style=\"align-self:flex-start;max-width:500px;background:rgba(255,255,255,.08);border-radius:4px 18px 18px 18px;padding:14px 18px;font-size:22px;line-height:1.4\">En el <b>0:07</b>: hablas 4 segundos sin que cambie la imagen…</div></div></div><div class=note style=\"right:10px;top:50px;width:280px;transform:rotate(4deg)\">Ve la imagen<br>+ escucha el audio<br>+ te da el minuto exacto</div><div class=sticker style=\"right:30px;top:310px;font-size:26px;transform:rotate(-4deg)\">MP4 o WebM</div>",
+   "texto": "Le subes un video y te dice <b>qué se ve y qué se oye</b>, con el minuto exacto.",
+   "caja_titulo": "PÍDELE ASÍ",
+   "caja_texto": "Plus o superior: “mira este video y dime en qué segundo <span class=v>se pierde la atención</span>”."
+  },
+  {
+   "num": "03",
+   "etiqueta": "CHATGPT",
+   "titulo": "Y también <em>escucha audios</em>",
+   "grafico": "<div class=win style=\"left:0;top:10px;width:600px;height:395px\"><div class=bar><i></i><i></i><i></i><span>ChatGPT · Audio</span></div><div style=\"padding:22px 26px;display:flex;flex-direction:column;gap:16px\"><div style=\"display:flex;align-items:flex-end;gap:6px;height:90px;padding:0 8px\"><i style=\"width:12px;height:30%;background:var(--vio);border-radius:4px\"></i><i style=\"width:12px;height:70%;background:var(--vio);border-radius:4px\"></i><i style=\"width:12px;height:45%;background:var(--vio);border-radius:4px\"></i><i style=\"width:12px;height:90%;background:var(--pink);border-radius:4px\"></i><i style=\"width:12px;height:100%;background:var(--pink);border-radius:4px\"></i><i style=\"width:12px;height:85%;background:var(--pink);border-radius:4px\"></i><i style=\"width:12px;height:50%;background:var(--vio);border-radius:4px\"></i><i style=\"width:12px;height:65%;background:var(--vio);border-radius:4px\"></i><i style=\"width:12px;height:35%;background:var(--vio);border-radius:4px\"></i><i style=\"width:12px;height:75%;background:var(--vio);border-radius:4px\"></i><i style=\"width:12px;height:40%;background:var(--vio);border-radius:4px\"></i><i style=\"width:12px;height:60%;background:var(--vio);border-radius:4px\"></i><span style=\"margin-left:14px;font-family:JB;font-size:18px;color:var(--mute)\">reunion.wav</span></div><div style=\"align-self:flex-start;max-width:520px;background:rgba(255,255,255,.08);border-radius:4px 18px 18px 18px;padding:14px 18px;font-size:22px;line-height:1.4\">En el <b>12:40</b> se pisan hablando y no se entiende quién dijo el precio.</div></div></div><div class=sticker style=\"right:30px;top:60px;font-size:26px;transform:rotate(-4deg)\">ruido · voces · pisadas</div><div class=note style=\"right:10px;top:200px;width:270px;transform:rotate(4deg)\">¿No sube? Expórtalo en WAV</div>",
+   "texto": "Te dice <b>dónde hay ruido</b>, quién habla o cuándo se pisan. Ideal para reuniones y podcasts.",
+   "caja_titulo": "CÓMO PROBARLO",
+   "caja_texto": "Plus o superior: chat nuevo con <span class=v>GPT-6.3 Astra</span>, adjunta el audio y pregúntale."
+  },
+  {
+   "num": "04",
+   "etiqueta": "CHATGPT · MAC",
+   "titulo": "ChatGPT <em>maneja tu Mac</em>",
+   "grafico": "<div class=win style=\"left:0;top:10px;width:600px;height:395px\"><div class=bar><i></i><i></i><i></i><span>ChatGPT · Skydive</span></div><div style=\"display:flex;height:100%\"><div style=\"width:200px;border-right:2px solid var(--line);padding:18px;font-size:19px;color:var(--mute);line-height:1.9\">Chats<br>Proyectos<br>Imágenes<br><span style=\"color:var(--pink);font-weight:700\">✦ Skydive</span></div><div style=\"flex:1;padding:22px;font-size:21px;line-height:1.5\"><div style=\"background:var(--pink);color:#fff;border-radius:18px 18px 4px 18px;padding:12px 16px\">Pasa estas facturas a una hoja de cálculo</div><div style=\"margin-top:14px;color:var(--mute)\">Abriendo Numbers… copiando 12 facturas…</div><div style=\"margin-top:16px\"><span style=\"font-family:JB;font-size:18px;background:var(--pinks);color:var(--pink);padding:7px 14px;border-radius:999px\">■ Detener</span></div></div></div></div><div class=note style=\"right:10px;top:60px;width:280px;transform:rotate(4deg)\">Le hablas o le escribes y lo hace por ti</div><div class=sticker style=\"right:30px;top:300px;font-size:26px;transform:rotate(-4deg)\">10 veces más rápido</div>",
+   "texto": "Le pides algo y <b>lo hace en tu computador</b>, o te señala dónde hacer clic. Lo frenas cuando quieras.",
+   "caja_titulo": "DÓNDE ENCONTRARLO",
+   "caja_texto": "App de ChatGPT para Mac, plan <span class=v>Pro</span>: barra lateral → Skydive → da los permisos."
+  }
+ ],
+ "cierre": {
+  "mini": "prompts",
+  "titulo": "¿Quieres los<br><em>4 prompts?</em>",
+  "palabra": "WIDGET",
+  "promesa": "y te mando los prompts + pasos por DM ✦",
+  "items": [
+   "Widgets con Claude",
+   "Videos en ChatGPT",
+   "Audios en ChatGPT",
+   "Skydive en Mac"
+  ]
+ }
+}
