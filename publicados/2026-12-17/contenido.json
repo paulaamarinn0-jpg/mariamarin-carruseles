@@ -1,0 +1,70 @@
+{
+ "serie": "noticias IA",
+ "portada": {
+  "hashtag": "#GEMINILIVE",
+  "sticker": "salió esta semana ✦",
+  "titulo": "Gemini ya sigue trabajando <em style=\"font-style:italic;color:var(--pink)\">aunque cuelgues.</em>",
+  "subtitulo": "+ Google ya te hace canciones de 5 minutos y las editas por partes",
+  "foto": "lentes.jpg"
+ },
+ "slides": [
+  {
+   "num": "01",
+   "etiqueta": "GEMINI LIVE",
+   "titulo": "Apuntas la cámara, <em>te arma la lista</em>",
+   "grafico": "<div class=win style=\"left:0;top:10px;width:330px;height:395px;padding:18px\"><div style=\"font-family:JB;font-size:16px;color:var(--mute)\">● LIVE · CÁMARA</div><div style=\"margin-top:12px;height:250px;border-radius:20px;background:linear-gradient(160deg,#3a2a55,#1c1530);position:relative;overflow:hidden\"><div style=\"position:absolute;left:24px;top:30px;width:110px;height:80px;border:3px solid var(--pink);border-radius:10px\"></div><div style=\"position:absolute;left:150px;top:60px;width:110px;height:80px;border:3px solid var(--pink);border-radius:10px\"></div><div style=\"position:absolute;left:60px;top:150px;width:120px;height:80px;border:3px solid var(--vio);border-radius:10px\"></div></div><div style=\"margin-top:16px;background:var(--pink);color:#fff;border-radius:14px;padding:10px 14px;font-size:19px\">Haz el inventario de estas cajas</div></div><div class=win style=\"left:370px;top:40px;width:420px;height:330px\"><div class=bar><i></i><i></i><i></i><span>Sheets · Inventario</span></div><div style=\"padding:14px 18px;font-size:20px;line-height:2\"><div style=\"display:flex;justify-content:space-between;color:var(--mute);font-family:JB;font-size:16px\"><span>CAJA</span><span>CONTENIDO</span></div><div style=\"display:flex;justify-content:space-between;border-top:2px solid var(--line)\"><span>1</span><span>Luces navideñas</span></div><div style=\"display:flex;justify-content:space-between;border-top:2px solid var(--line)\"><span>2</span><span>Cables y cargadores</span></div><div style=\"display:flex;justify-content:space-between;border-top:2px solid var(--line)\"><span>3</span><span>Ropa de invierno</span></div></div></div><div class=sticker style=\"right:20px;top:330px;font-size:26px;transform:rotate(-4deg)\">gratis ✓</div>",
+   "texto": "Le muestras algo con la cámara y lo <b>organiza en Sheets o Docs</b> por ti. Gratis en Android y iPhone.",
+   "caja_titulo": "PÍDELE ASÍ",
+   "caja_texto": "En Live, con la cámara: “haz un inventario de <span class=v>estas cajas</span> en una hoja de Sheets”."
+  },
+  {
+   "num": "02",
+   "etiqueta": "GEMINI LIVE",
+   "titulo": "Cuelgas y <em>sigue trabajando</em>",
+   "grafico": "<div class=win style=\"left:0;top:10px;width:520px;height:395px\"><div class=bar><i></i><i></i><i></i><span>Pantalla bloqueada</span></div><div style=\"padding:20px 24px;display:flex;flex-direction:column;gap:14px\"><div style=\"font-family:Fr;font-weight:900;font-size:64px;text-align:center\">7:42</div><div style=\"background:rgba(255,255,255,.08);border-radius:16px;padding:14px 16px;font-size:20px;line-height:1.4\"><b style=\"color:var(--pink)\">Gemini ✦</b><br>Tu comparación de aspiradoras ya está lista en Docs.</div><div style=\"background:rgba(255,255,255,.08);border-radius:16px;padding:14px 16px;font-size:20px;line-height:1.4\"><b style=\"color:var(--pink)\">Gemini ✦</b><br>Dejé el borrador del correo en Gmail.</div></div></div><div class=note style=\"right:10px;top:50px;width:300px;transform:rotate(4deg)\">Le pides varias cosas de una y bloqueas el cel</div><div class=sticker style=\"right:30px;top:300px;font-size:26px;transform:rotate(-4deg)\">te avisa cuando acaba</div>",
+   "texto": "Bloqueas el celular o entras a una reunión y <b>Gemini termina la tarea</b>. Te avisa cuando está lista.",
+   "caja_titulo": "CÓMO PROBARLO",
+   "caja_texto": "App de Gemini → ícono <span class=v>Live</span> → pídele la tarea por voz → cuelga y espera el aviso."
+  },
+  {
+   "num": "03",
+   "etiqueta": "LYRIA 4",
+   "titulo": "Canciones de <em>hasta 5 minutos</em>",
+   "grafico": "<div class=win style=\"left:0;top:10px;width:600px;height:395px\"><div class=bar><i></i><i></i><i></i><span>Flow Music · Lyria 4</span></div><div style=\"padding:20px 24px\"><div style=\"font-family:JB;font-size:16px;color:var(--mute)\">PLAN DE LA CANCIÓN</div><div style=\"display:flex;gap:8px;margin-top:14px;font-size:18px\"><div style=\"flex:1;background:rgba(255,255,255,.08);border-radius:10px;padding:12px 8px;text-align:center\">Intro<br><span style=\"color:var(--mute);font-size:15px\">0:00</span></div><div style=\"flex:1.4;background:rgba(255,255,255,.08);border-radius:10px;padding:12px 8px;text-align:center\">Verso<br><span style=\"color:var(--mute);font-size:15px\">0:15</span></div><div style=\"flex:1.4;background:var(--pink);color:#fff;border-radius:10px;padding:12px 8px;text-align:center\">Coro ✎<br><span style=\"font-size:15px\">0:48</span></div><div style=\"flex:1;background:rgba(255,255,255,.08);border-radius:10px;padding:12px 8px;text-align:center\">Final<br><span style=\"color:var(--mute);font-size:15px\">1:30</span></div></div><div style=\"margin-top:22px;background:rgba(255,255,255,.08);border-radius:14px;padding:14px 16px;font-size:20px\">Reescribe solo el coro, más alegre</div><div style=\"margin-top:14px;font-family:JB;font-size:16px;color:var(--mute)\">INSTRUMENTOS</div><div style=\"display:flex;gap:10px;margin-top:10px;font-size:18px\"><span class=tag>voz</span><span class=tag>batería</span><span class=tag>guitarra → piano</span></div></div></div><div class=sticker style=\"right:30px;top:70px;font-size:26px;transform:rotate(4deg)\">editas por partes</div><div class=note style=\"right:20px;top:220px;width:250px;transform:rotate(-3deg)\">De 45 segundos a 5 minutos</div>",
+   "texto": "Primero planea la canción y después <b>cambias solo el coro</b> o un instrumento, sin rehacerla.",
+   "caja_titulo": "DÓNDE ENCONTRARLO",
+   "caja_texto": "En <span class=v>Google Flow Music</span> (web, Android y iPhone). Salió el 15 de diciembre."
+  },
+  {
+   "num": "04",
+   "etiqueta": "LYRIA 4",
+   "titulo": "Traduce tu canción <em>al español</em>",
+   "grafico": "<div class=win style=\"left:0;top:10px;width:420px;height:300px\"><div class=bar><i></i><i></i><i></i><span>Letra · original</span></div><div style=\"padding:20px 24px;font-size:22px;line-height:1.6;color:var(--mute)\">♪ Dancing in the kitchen,<br>lights are on tonight ♪</div></div><div style=\"position:absolute;left:440px;top:120px;font-size:56px;color:var(--pink)\">→</div><div class=win style=\"left:520px;top:60px;width:420px;height:300px\"><div class=bar><i></i><i></i><i></i><span>Letra · español</span></div><div style=\"padding:20px 24px;font-size:22px;line-height:1.6\">♪ Bailando en la cocina,<br>las luces encendidas ♪</div></div><div class=sticker style=\"left:60px;top:340px;font-size:24px;transform:rotate(-3deg)\">ES · EN · FR · IT · PT · JA</div>",
+   "texto": "Lyria 4 <b>traduce la letra</b> entre inglés, español, francés, italiano, portugués y japonés.",
+   "caja_titulo": "EL DATO",
+   "caja_texto": "Trae marca de agua invisible <span class=v>SynthID</span>: puedes verificar en Gemini si un audio es de IA."
+  },
+  {
+   "num": "05",
+   "etiqueta": "LO QUE VIENE",
+   "titulo": "Gemini que <em>llama por ti</em>",
+   "grafico": "<div class=win style=\"left:0;top:10px;width:580px;height:395px\"><div class=bar><i></i><i></i><i></i><span>Gemini · Agente</span></div><div style=\"padding:22px 26px;display:flex;flex-direction:column;gap:14px\"><div style=\"align-self:flex-end;max-width:420px;background:var(--pink);border-radius:18px 18px 4px 18px;padding:14px 18px;font-size:21px;color:#fff\">Llama a 5 talleres y pregunta precio de llantas</div><div style=\"align-self:flex-start;max-width:470px;background:rgba(255,255,255,.08);border-radius:4px 18px 18px 18px;padding:14px 18px;font-size:21px;line-height:1.4\">Listo ✦ El más barato tiene cupo mañana a las 9. ¿Agendo?</div><div style=\"font-family:JB;font-size:16px;color:var(--mute)\">✓ te pide permiso antes de pagar o enviar</div></div></div><div class=note style=\"right:10px;top:50px;width:300px;transform:rotate(4deg)\">Hoy: EE. UU., Canadá, Australia y Corea</div><div class=sticker style=\"right:30px;top:290px;font-size:26px;transform:rotate(-4deg)\">más países en 2027</div>",
+   "texto": "La nueva pestaña Agente <b>llama a negocios</b>, compara precios y te manda un resumen cada mañana.",
+   "caja_titulo": "EL DATO",
+   "caja_texto": "Gratis, pero por ahora solo en <span class=v>4 países</span>. Google dice que llega a más a inicios del próximo año."
+  }
+ ],
+ "cierre": {
+  "mini": "links",
+  "titulo": "¿Quieres los<br><em>pasos y links?</em>",
+  "palabra": "GEMINI",
+  "promesa": "y te mando los prompts + links por DM ✦",
+  "items": [
+   "Inventario con Live",
+   "Tareas al colgar",
+   "Canciones con Lyria 4",
+   "Traducir letras",
+   "Agente de Gemini"
+  ]
+ }
+}
